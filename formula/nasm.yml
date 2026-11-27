@@ -1,0 +1,5 @@
+summary: Netwide Assembler (NASM) is an 80x86 assembler
+webpage: https://www.nasm.us
+version: 3.01
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.11.27/nasm-3.01-freebsd-14.5-amd64.release.tar.xz
+bin-sha: 670cb584ebf65a7217b0be40713bbbc2f59e31fa5fc7f2965f0893ebc10c2bdb
