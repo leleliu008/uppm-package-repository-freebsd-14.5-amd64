@@ -1,5 +1,5 @@
 summary: Universal Prebuild Package Manager
 webpage: https://github.com/leleliu008/uppm
 version: 0.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.11.30/uppm-0.17.0-freebsd-14.5-amd64.release.tar.xz
-bin-sha: 5dadca5febaec979790c90d23923301c61c5a0677a3aa243a694a9805c92a47e
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.07/uppm-0.17.0-freebsd-14.5-amd64.release.tar.xz
+bin-sha: 740bec037a96483f919c1965105f7763ae225fd626f55275ce3442cee59438b4

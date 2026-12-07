@@ -1,5 +1,5 @@
 summary: Arbitrary precision numeric processing language
 webpage: https://www.gnu.org/software/bc
 version: 1.08.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.11.30/bc-1.08.2-freebsd-14.5-amd64.release.tar.xz
-bin-sha: 17b352283ee4f7bce636001b860a7ab7e275b0c90c9eca70b03148afca887f69
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.07/bc-1.08.2-freebsd-14.5-amd64.release.tar.xz
+bin-sha: 13e3bafbd9955594c8c8229e23688f9aec2a4f56905807af85cfbe48436fbf5f

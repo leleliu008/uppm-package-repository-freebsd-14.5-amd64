@@ -1,5 +1,5 @@
 summary: A command-line utility to print your currently running system information
 webpage: https://github.com/leleliu008/sysinfo
-version: 2026.11.30
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.11.30/sysinfo-2026.11.30-freebsd-14.5-amd64.release.tar.xz
-bin-sha: eac2ee98a5782a849a1b909e2be4366815e352a9a00df36589d7cf295a98ec23
+version: 2026.12.07
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.07/sysinfo-2026.12.07-freebsd-14.5-amd64.release.tar.xz
+bin-sha: 149485a8084bdcdf40457dc6a1ca2f4a2798235ba146c7eb095e950f79356fa3
