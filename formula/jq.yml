@@ -1,5 +1,5 @@
 summary: A lightweight and flexible command-line JSON processor
 webpage: https://jqlang.github.io/jq/
 version: 1.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.07/jq-1.8.2-freebsd-14.5-amd64.release.tar.xz
-bin-sha: f2bc32993f1658564d0b6a47747e8bec4d00340d6f513cfa6ecb8051abf038ca
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.29/jq-1.8.2-freebsd-14.5-amd64.release.tar.xz
+bin-sha: 226a9b4e7e4b9d81e8b3fcb5e7ad98af025da84a29c790af9461a0f82e7aa97f

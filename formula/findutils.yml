@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding files
 webpage: https://www.gnu.org/software/findutils
 version: 4.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.07/findutils-4.11.0-freebsd-14.5-amd64.release.tar.xz
-bin-sha: 728308917414496fad7cc34a3aef3c6c9c17d24c0c90296cac1866c8b3dc1bf7
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.29/findutils-4.11.0-freebsd-14.5-amd64.release.tar.xz
+bin-sha: 08ade95a3be81a1c5adf5b3d6c88f2e0696c4d21eedff1b4b81784b61b97d58d

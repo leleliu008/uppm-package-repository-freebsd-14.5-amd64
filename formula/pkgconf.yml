@@ -1,5 +1,5 @@
 summary: Reimplementation of pkg-config
-webpage: http://pkgconf.org
-version: 2.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.07/pkgconf-2.5.1-freebsd-14.5-amd64.release.tar.xz
-bin-sha: f6757f436fc3d6dc5e3fe263c92a6e826b3ce4b06cf7b779748fd9fddb3de339
+webpage: https://github.com/pkgconf/pkgconf
+version: 3.0.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.5-amd64/releases/download/2026.12.29/pkgconf-3.0.11-freebsd-14.5-amd64.release.tar.xz
+bin-sha: c98fc841b0be0bf8fc7ebcb4e408ddfe19cec289bb7b86d8c8c642b83313ce0c
